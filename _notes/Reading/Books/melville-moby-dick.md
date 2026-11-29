@@ -1,6 +1,6 @@
 ---
 date: 2025-12-14T20:14:33-6:00
-last_modified_at: 2026-09-03
+last_modified_at: 2026-11-28
 reading: true
 reading_books: true
 excerpt: "Our anonymous narrator gets bored and joins a whaling expedition. I'm sure it'll end well!"
@@ -16,9 +16,9 @@ date_read:
 date_started: 2026-01-01
 current: true # false
 reading_status: 'started' # 'finished'
-progress_current: 358
+progress_current: 374
 progress_max: 427
 genre: [fiction, book, novel] # fiction theory book novel article practice pedagogy criticism
 ---
 
-I'm reading this in January 2026, as part of the [2026 Month of Dick 🐋](https://bsky.app/profile/jacobharr.is/post/3magtsxttus2m) group read on Bluesky.  
+I'm reading this in January 2026, as part of the [2026 Month of Dick 🐋](https://bsky.app/profile/jacobharr.is/post/3magtsxttus2m) group read on Bluesky.
