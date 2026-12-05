@@ -11,15 +11,16 @@ comment:
 # Protect words that should not be converted to title case using this syntax: Spin wave dispersion on the <span class="nocase">nm</span> scale
 # In CSL YAML databases, pandoc parses Markdown: https://pandoc.org/MANUAL.html#specifying-bibliographic-data
 # YAML files aren't elegant to work with in terms of folding & such, so [Better Comments](https://github.com/aaron-bond/better-comments) in VS Code makes it much easier to quickly find sections.
+# ? Last updated: 2026-12-03
 
 references:
 
 - list: exam-list-01
-## Exam List 01
-## Information Control and Making Meaning in Modern/Postmodern Texts
+## ? Exam List 01
+## ? Information Control and Making Meaning in Modern/Postmodern Texts
 
 - sublist: exam-list-01-fiction
-### EL01 Fiction
+### ? EL01 Fiction
 
 - id: asimovFoundation
   type: book
@@ -259,9 +260,9 @@ references:
   isbn:
   copy-provenance:
 
-# - comment:  
+# - comment:
 - sublist: el01-theory-books
-### EL01 Theory
+### ? EL01 Theory
 
 - id: benjaminRaceAfterTechnology
   type: book
@@ -468,11 +469,10 @@ references:
   isbn:
   copy-provenance:
 
-# - comment:  
+# - comment:
 - sublist: el01-theory-articles
-## EL01 Theory Articles
-
-### Batch One (workUnit01)
+## ? EL01 Theory Articles
+### ! Batch One (workUnit01)
 
 - id: buddInstancesIdeology
   type: article-journal
@@ -569,9 +569,8 @@ references:
   publisher-full: 
   url:
 
-## EL01 Theory Articles
-
-### Batch Two (workUnit01)
+## ? EL01 Theory Articles
+### ! Batch Two (workUnit01)
 
 - id: olsonPowerToName
   type: article-journal
@@ -733,14 +732,13 @@ references:
   date-added: 2025-10-23 22:29:38-6:00
   date-modified:
 
-# - comment:  
+# - comment:
 - list: exam-list-02
-## EL02
-
-## Mobility, Agency, & Surveillance in 20th & 21st Century American Literature
+## ? EL02
+## ? Mobility, Agency, & Surveillance in 20th & 21st Century American Literature
 
 - sublist: el02-fiction
-### EL02 Fiction
+### ? EL02 Fiction
 
 - id: butlerKindred
   type: book
@@ -964,12 +962,12 @@ references:
   isbn: 9780060837563
   copy-provenance:
 
-# - comment:  
+# - comment:
 - sublist: el02-tc
-### EL02 Theory & Criticism  
+### ? EL02 Theory & Criticism
 
 - sublist: el02-tc-books
-#### EL02 T&C Books  
+#### ? EL02 T&C Books
 
 - id: cecireExperimental
   type: book
@@ -1094,11 +1092,10 @@ references:
   isbn:
   copy-provenance:
 
-# - comment:  
+# - comment:
 - sublist: el02-tc-articles
-#### EL02 T&C Articles
-
-##### EL02 T&C Articles Batch01
+#### ? EL02 T&C Articles
+##### ! EL02 T&C Articles Batch01
 
 - id: appiahIsThePost
   author:
@@ -1227,7 +1224,7 @@ references:
   date-modified:
 
 # - comment:
-##### EL02 T&C Articles Batch02
+##### ! EL02 T&C Articles Batch02
 
 - id: foucaultPanopticism
   type: chapter
@@ -1432,17 +1429,15 @@ references:
   date-added: 2025-04-07 22:56:53-6:00
   date-modified:
 
-# - comment:  
+# - comment:
 - list: el03-teaching
-## EL03
-
-## Composition and Information Literacy, Pedagogy and Instructional Design
+## ? EL03
+## ? Composition and Information Literacy, Pedagogy and Instructional Design
 
 - sublist: el03-infolit-articles
 
-### EL03 Articles  
-
-#### EL03 Article Batch01  
+### ? EL03 Articles
+#### ! EL03 Article Batch01
 
 - id: baerItsAllRelative
   type: article-journal
@@ -1598,8 +1593,8 @@ references:
   date-added: 2025-04-11 16:59:50-6:00
   date-modified:
 
-# - comment:  
-#### EL03 Article Batch02
+# - comment:
+#### ! EL03 Article Batch02
 
 - id: cookeCriticalLibraryInstructionPedagogicalTool
   type: article-journal
@@ -1752,8 +1747,8 @@ references:
   date-added: 2025-04-12 14:47:51-6:00
   date-modified:
 
-# - comment:  
-#### EL03 Article Batch03
+# - comment:
+#### ! EL03 Article Batch03
 
 - id: patinInterruptingEpistemicide
   type: article-journal
@@ -1931,8 +1926,8 @@ references:
   date-modified:
 
 - sublist: el03-infolit-books
-### EL03 Books
-#### EL03 Composition and Information Literacy Books
+### ? EL03 Books
+#### ? EL03 Composition and Information Literacy Books
 
 - id: baerInfoLitWritingStudiesConversation
   type: book
@@ -2326,7 +2321,7 @@ references:
   date-modified:
 
 - sublist: el03-instruction-books
-#### EL03 Pedagogy and Instructional Design Books
+#### ? EL03 Pedagogy and Instructional Design Books
 
 - id: beanEngagingIdeas
   type: book
@@ -2732,10 +2727,10 @@ references:
   date-modified:
 
 - list: dearth-of-the-author
-## Dearth of the Author
+## ? Dearth of the Author
 
 - sublist: dearth-articles
-### Dearth of the Author articles
+### ? Dearth of the Author articles
 
 - id: benderDangersOfStochasticParrots
   type: article-journal
@@ -3174,7 +3169,7 @@ references:
   date-modified:
 
 - sublist: dearth-books
-### Dearth of the Author books
+### ? Dearth of the Author books
 
 - id: hayotElementsAcademicStyle
   type: book
