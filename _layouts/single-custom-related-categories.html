@@ -11,6 +11,10 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
   <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+  <meta property="article:author" content="Ryan P. Randall">
+  <meta property="zotero:itemType" content="blogPost">
+  <meta name="prism.genre" content="blogentry">
+
 {% assign breadcrumbs_enabled = site.breadcrumbs %}
 {% if page.breadcrumbs != null %}
   {% assign breadcrumbs_enabled = page.breadcrumbs %}
@@ -21,9 +25,9 @@ layout: default
   {% endunless %}
 {% endif %}
 
-    {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {% if page.title %}<meta itemprop="headline" property="dc:title" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
+    {% if page.date %}<meta itemprop="datePublished" property="dc:date" content="{{ page.date | date_to_xmlschema }}">{% endif %}
     {% if page.last_modified_at %}<meta itemprop="dateModified" content="{{ page.last_modified_at | date_to_xmlschema }}">{% endif %}
 
     <div class="page__inner-wrap">
