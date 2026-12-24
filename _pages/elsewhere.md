@@ -2,7 +2,7 @@
 permalink: /elsewhere/
 title: "Elsewhere"
 date: 2022-12-31
-last_modified_at: 2025-12-28
+last_modified_at: 2026-12-24
 # header: 
 #  image: /assets/images/pocket-notebooks.jpg
 #  image_description: "ryan's pocket notebooks"
@@ -10,10 +10,10 @@ toc: true
 featured_pages: true
 author_profile: true
 ---
-Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative_url }}) popped up online, around this site and beyond.  
+Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative_url }}) popped up online, around this site and beyond.
 
 ## Sections of This Site
-{: style="font-size: 1.7rem;"}  
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
@@ -51,7 +51,7 @@ Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative
 </ul>
 
 ## Professional Presences
-{: style="font-size: 1.7rem;"}  
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
@@ -81,8 +81,8 @@ Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative
 </li>
 </ul>
 
-## Authoring and Editing  
-{: style="font-size: 1.7rem;"}  
+## Authoring and Editing
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
@@ -97,18 +97,18 @@ Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative
 </li>
 </ul>
 
-## Social Media  
-{: style="font-size: 1.7rem;"}  
+## Social Media
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
-    <a href="https://hcommons.social/@ryanrandall" itemprop="sameAs" rel="me nofollow noopener noreferrer" class="btn btn--primary btn--x-large" style="display: block;">
-    <i class="fab fa-mastodon" aria-hidden="true" style="margin-right: .5em;"></i>Mastodon (At HCommons.Social)
+    <a href="https://blacksky.community/profile/did:plc:7orupv2alwsda6l7nkxhcz2x" itemprop="sameAs" rel="me nofollow noopener noreferrer" class="btn btn--primary btn--x-large" style="display: block;">
+    <i class="fa-brands fa-square-bluesky" aria-hidden="true" style="margin-right: .5em;"></i>Bluesky (via Myatproto.social)
     </a>
 </li>
 <li role="listitem">
-    <a href="https://bsky.app/profile/ryanpatrickrandall.com" itemprop="sameAs" rel="me nofollow noopener noreferrer" class="btn btn--primary btn--x-large" style="display: block;">
-    <i class="fa-brands fa-square-bluesky" aria-hidden="true" style="margin-right: .5em;"></i>BlueSky
+    <a href="https://hcommons.social/@ryanrandall" itemprop="sameAs" rel="me nofollow noopener noreferrer" class="btn btn--primary btn--x-large" style="display: block;">
+    <i class="fab fa-mastodon" aria-hidden="true" style="margin-right: .5em;"></i>Mastodon (via HCommons.social)
     </a>
 </li>
 <!--
@@ -121,7 +121,7 @@ Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative
 </ul>
 
 ## Shared Reading
-{: style="font-size: 1.7rem;"}  
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
@@ -144,7 +144,7 @@ Here are some of the places I've [rhizomatically]({{ '/links-rhizome' | relative
 </ul>
 
 ## Tinkerings
-{: style="font-size: 1.7rem;"}  
+{: style="font-size: 1.7rem;"}
 
 <ul class="list-unstyled" role="list">
 <li role="listitem">
